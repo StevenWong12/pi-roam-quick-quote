@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.4.0]
+
+- Changed the plugin ID from `quick-quote.selection` to `quickquote.selection` to avoid tool name normalization warnings.
+- Disable the previous version before installing v0.4.0 to avoid duplicate Quote buttons.
+
 ## [0.3.1]
 
 - Added project checks, development instructions and the MIT license.
