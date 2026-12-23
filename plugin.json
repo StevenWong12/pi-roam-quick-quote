@@ -1,0 +1,5 @@
+{
+  "name":"yanki.quick-quote", "version":"0.2.0", "title":"Quick Quote",
+  "description":"Quote selected chat text into the current conversation's draft.",
+  "requires":["pi.transcript"], "icon":"layers"
+}
