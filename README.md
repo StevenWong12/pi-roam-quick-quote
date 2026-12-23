@@ -9,7 +9,7 @@ Quote part of a Pi Roam chat message without copying and pasting. Select text in
 In Pi Roam, open **Plugins → Add plugin** and paste this URL:
 
 ```text
-https://github.com/StevenWong12/pi-roam-quick-quote.git@v0.3.0
+https://github.com/StevenWong12/pi-roam-quick-quote.git@v0.3.1
 ```
 
 Choose **Look up**, review the plugin, then select **Install**.
@@ -28,12 +28,19 @@ Quick Quote captures plain text, not the original Markdown formatting. Selection
 
 Quick Quote uses the `pi.transcript` composer extension point. The native quote chip format is an internal implementation detail, not part of the public `insert` type. After upgrading Pi Roam, check that quotes still appear correctly in drafts and sent messages.
 
-## Tests
+## Development
 
-Run the tests with Node.js 22.18+ or 24+:
+Use Node.js 26.15.1 or later. From the repository root, run:
 
 ```sh
-node --experimental-strip-types --test test/quote.test.mjs
+npm install --ignore-scripts
+npm run check
 ```
 
-The tests cover quote construction and popup placement, not the live Pi Roam interface.
+The checks cover TypeScript, Biome, Pi Roam plugin validation, and unit tests for quote construction and popup placement. To run only the unit tests, use `npm test`. To verify the interface, install the folder locally and try quoting two selections into a draft that already contains text.
+
+Releases are distributed through [GitHub](https://github.com/StevenWong12/pi-roam-quick-quote/releases), not npm. See the [changelog](CHANGELOG.md) for release notes.
+
+## License
+
+[MIT](LICENSE)

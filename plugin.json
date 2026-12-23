@@ -1,5 +1,9 @@
 {
-  "name":"quick-quote.selection", "version":"0.3.0", "title":"Quick Quote",
-  "description":"Quote selected chat text into the current conversation's draft.",
-  "requires":["pi.transcript"], "icon":"layers"
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "quick-quote.selection",
+	"version": "0.3.1",
+	"title": "Quick Quote",
+	"description": "Quote selected chat text into the current conversation's draft.",
+	"requires": ["pi.transcript"],
+	"icon": "layers"
 }

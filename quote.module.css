@@ -1,9 +1,25 @@
 :root button[data-quick-quote] {
-  position: fixed; z-index: 10000; display: inline-flex; align-items: center;
-  padding: 0 13px; height: 32px; white-space: pre; user-select: none; cursor: pointer;
-  border: 1px solid var(--semantic-color-border-secondary); border-radius: 10px;
-  font: 550 13px/1 system-ui, sans-serif;
-  color: var(--semantic-color-text-primary); background: var(--semantic-color-background-surface);
-  box-shadow: 0 3px 14px #0003, 0 1px 3px #0002;
+	position: fixed;
+	z-index: 10000;
+	display: inline-flex;
+	align-items: center;
+	padding: 0 13px;
+	height: 32px;
+	white-space: pre;
+	user-select: none;
+	cursor: pointer;
+	border: 1px solid var(--semantic-color-border-secondary);
+	border-radius: 10px;
+	font:
+		550 13px / 1 system-ui,
+		sans-serif;
+	color: var(--semantic-color-text-primary);
+	background: var(--semantic-color-background-surface);
+	box-shadow:
+		0 3px 14px #0003,
+		0 1px 3px #0002;
 }
-:root button[data-quick-quote]:hover { background: var(--semantic-color-background-canvas); color: var(--rr-accent, var(--semantic-color-text-primary)); }
+:root button[data-quick-quote]:hover {
+	background: var(--semantic-color-background-canvas);
+	color: var(--rr-accent, var(--semantic-color-text-primary));
+}

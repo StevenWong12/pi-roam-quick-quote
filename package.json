@@ -1,0 +1,32 @@
+{
+	"name": "pi-roam-quick-quote",
+	"version": "0.3.1",
+	"private": true,
+	"type": "module",
+	"description": "Quote selected chat text in your Pi Roam draft.",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/StevenWong12/pi-roam-quick-quote.git"
+	},
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.10.0"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-roam": "1.11.0",
+		"@biomejs/biome": "2.3.5",
+		"typescript": "7.1.1-rc",
+		"@types/node": "26.6.12"
+	},
+	"scripts": {
+		"format": "biome check --write .",
+		"typecheck": "tsc -p .",
+		"lint": "biome check --error-on-warnings .",
+		"check:plugin": "pi-roam plugin check .",
+		"test": "node --test test/quote.test.mjs",
+		"check": "npm run typecheck && npm run lint && npm run check:plugin && npm test"
+	}
+}
