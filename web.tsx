@@ -5,7 +5,7 @@ import { useEffect, useRef } from 'react';
 import { makeQuote, place } from './quote.ts';
 import './quote.module.css';
 
-const quick = plugin('yanki.quick-quote');
+const quick = plugin('quick-quote.selection');
 const localized = {
   'zh-Hans': {title:'划词引用', quote:'引用', hint:'引用选中文字到当前草稿'},
   'zh-Hant': {title:'選取引用', quote:'引用', hint:'將選取的文字引用到目前的草稿'},

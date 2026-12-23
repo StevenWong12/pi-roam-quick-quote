@@ -4,10 +4,12 @@ Quote part of a Pi Roam chat message without copying and pasting. Select text in
 
 ## Installation
 
+**Upgrading from v0.2.0?** The plugin ID changed in v0.3.0. Disable the previous version before installing this one to avoid duplicate Quote buttons.
+
 In Pi Roam, open **Plugins → Add plugin** and paste this URL:
 
 ```text
-https://github.com/StevenWong12/pi-roam-quick-quote.git@v0.2.0
+https://github.com/StevenWong12/pi-roam-quick-quote.git@v0.3.0
 ```
 
 Choose **Look up**, review the plugin, then select **Install**.
