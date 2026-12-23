@@ -24,12 +24,6 @@ To install from a local folder instead, download the source archive from [Releas
 
 Quick Quote captures plain text, not the original Markdown formatting. Selections spanning multiple messages are ignored. To disable the plugin, turn off **Quick Quote** in **Plugins**.
 
-## Language and privacy
-
-The button and tooltip follow Pi Roam's interface language. Supported languages are English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, Spanish, and French.
-
-The plugin runs in the Pi Roam interface. It makes no network requests of its own and requires no clipboard access, screen recording, or macOS automation permissions.
-
 ## Compatibility
 
 Quick Quote uses the `pi.transcript` composer extension point. The native quote chip format is an internal implementation detail, not part of the public `insert` type. After upgrading Pi Roam, check that quotes still appear correctly in drafts and sent messages.
